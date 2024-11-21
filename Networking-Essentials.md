@@ -12,7 +12,12 @@
     4. Mail carrier picks letter up.
        * Takes letter to local post office.
     5. Post office sorts and sends to next PO facility.
-       *
+       * Uses ZIP code.
+    6. How does PO know where to send the letter next?
+       * Postal service has its own "routing lists".
+    7. Ends at the local PO of recipient.
+    8. Mail carrier delivers to recipient.
+       * Uses street address.
   * Packet
     1. Look up recipient address.
        * Domain Name System (DNS)
@@ -22,4 +27,15 @@
     3. Send packets to network interface controller (NIC)
     4. Transmit onto network.
        * Send to local router (Default Gateway)
-    5. 
+    5. Router sends packet to next router.
+       * Uses network ID of IP address.
+    6. How does the router know where to send the packet next?
+       * "Routing table" of IP networks.
+    7. Ends up at the local router of recipient.
+    8. Router and switches send to recipient.
+       * Use the host ID of IP address.
+* What does the Postal Analogy Tell Us About Networks?
+  * **Connectivity:** 
+    * We need systems to be connected
+    * for the 1s and 0s to flow between them.
+  * 
