@@ -37,5 +37,9 @@
 * What does the Postal Analogy Tell Us About Networks?
   * **Connectivity:** 
     * We need systems to be connected
-    * for the 1s and 0s to flow between them.
-  * 
+    * 1s and 0s need to flow between them.
+  * **Physical Addressing:**
+    * We need "nodes" on the network to have physical addresses that can be used to send and receive to the next "node".
+    * Street Addresses (Mail carrier identifies building by its street address) compared to MAC Addresses (Network adapters only pay attention to packets addressed to it's MAC address)
+  * **Logical Addressing:**
+    * 
