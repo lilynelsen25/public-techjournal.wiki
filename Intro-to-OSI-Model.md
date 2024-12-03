@@ -38,3 +38,15 @@
 * Why OSI Matters
   * It gives a visual description of what is going on with a particular networking system.
     * Helps narrow down problems.
+      * Is it a physical issue or something with the application?
+    * Computer programming.
+      * When developing an application, which other layers does it need to work with?
+    * Tech vendors selling new products.
+      * Will often refer to the OSI model to help customers understand which layer their products work with or whether it works "across the stack".
+* OSI & Network Protocols
+  * You will cover OSI and relevant protocols in depth in NET-215 Network Protocols.
+  * Why use a layered model?
+    * One universal "protocol" for all data transmission is inefficient.
+      * What happens if the transmission media changes (wired to wireless)?
+      * What happens if the addressing changes (IPv4 to IPv6)?
+      * 
