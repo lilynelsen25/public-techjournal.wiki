@@ -5,7 +5,9 @@
 * OSI Model
   * Open Systems Interconnection (OSI) is a network protocol framework that uses 7 layers.
   * The 7 layers define the different stages that data must go through to travel from one device to another over a network.
+
 ![image](https://github.com/user-attachments/assets/2c629ef6-9ce4-4d73-bfe8-da2cd44b708e)
+
   * Letter Analogy:
     * Application Layer (Layer 7)
       * Network: The data that the computer is sending/receiving.
