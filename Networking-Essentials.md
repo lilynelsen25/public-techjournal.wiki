@@ -46,4 +46,10 @@
     * Zip codes (postal)
     * IP Addresses (network)
   * **Routing:**
-    
+    * We need devices to connect to different networks.
+    * Zip codes are like network addresses. A Post Office must be in place to pass letters between them.
+    * Data Network "Routers" must have two interfaces on 2 or more networks so it can pass traffic between them.
+    * We don't need to know the whole path -- just where to go next.
+  * **Numbers & Names:**
+    * Computers like numbers and people like names.
+    * Converting names to numbers and vice versa is an important part of networking.
