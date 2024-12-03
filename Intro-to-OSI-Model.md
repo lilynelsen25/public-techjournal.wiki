@@ -35,4 +35,4 @@
       * USPS, UPS, FedEx, etc.
 * Why OSI Matters
   * It gives a visual description of what is going on with a particular networking system.
-    * 
+    * Helps narrow down problems.
