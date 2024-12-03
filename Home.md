@@ -2,6 +2,8 @@
 
 ## Champlain College
 
+### Spring 2023
+
 * [[NET-150-03]]
 
 ## Industry Experience
