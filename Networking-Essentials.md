@@ -42,4 +42,8 @@
     * We need "nodes" on the network to have physical addresses that can be used to send and receive to the next "node".
     * Street Addresses (Mail carrier identifies building by its street address) compared to MAC Addresses (Network adapters only pay attention to packets addressed to it's MAC address)
   * **Logical Addressing:**
-    * 
+    * We need to be able to uniquely identify networks and nodes with addresses that senders and receivers understand.
+    * Zip codes (postal)
+    * IP Addresses (network)
+  * **Routing:**
+    
