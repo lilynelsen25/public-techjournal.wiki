@@ -51,4 +51,22 @@
       * What happens if the addressing changes (IPv4 to IPv6)?
       * What happens if a system is running multiple instances of a service (multiple web services on the same server)?
     * Network developers realized the need to develop modular protocols that focus on one aspect of communication at a time.
-  * Dividing protocols into 
+  * Dividing protocols into layers helps..
+    * Both protocol designers and implementers manage the complexity of development of network protocols.
+    * To concentrate on one aspect of communication at a given time.
+* Benefits of OSI Model
+  * Using a layered model...
+    * **Assists in protocol design:** Protocols that operate at a specific layer have defined information that they act upon and a defined interface to the layers above and below.
+    * **Fosters Competition:** Products from different vendors can work together.
+    * **Prevents Changes from Affecting Other Layers:** Using a layered model prevents one change in technology or protocols from affecting the other layers above or below.
+    * **Provides a Common Language:** Describes different networking functions and capabilities in a way everyone can understand.
+* OSI & "Packets"
+  * When we consider OSI and modern networking:
+    * Protocol information is appended or prepended to the data we send.
+    * Devices inspect, and may change the relevant "header" for that protocol/layer.
+    * This process is known as **encapsulation**.
+  * For example...
+    * "What time it it" might be the data.
+    * Layer 3 would have the IP addresses of sender and receiver.
+    * Layer 2 would have the MAC addresses of the current (source) and next hop (destination).
+    * We can see this "decoded" in Wireshark.
