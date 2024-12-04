@@ -49,4 +49,6 @@
     * One universal "protocol" for all data transmission is inefficient.
       * What happens if the transmission media changes (wired to wireless)?
       * What happens if the addressing changes (IPv4 to IPv6)?
-      * 
+      * What happens if a system is running multiple instances of a service (multiple web services on the same server)?
+    * Network developers realized the need to develop modular protocols that focus on one aspect of communication at a time.
+  * Dividing protocols into 
