@@ -17,7 +17,8 @@
 * Boot up using iKVM.
 * Restart and spam F11 to get to boot menu.
 * Follow setup process, make sure to install to the largest of the two disks.
-* 
+* Make sure the Network Interface is on the right ethernet port.
+* Log in to ESXi with root creds.
 
 ## Deliverables
 
