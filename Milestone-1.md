@@ -20,5 +20,16 @@
 * Make sure the Network Interface is on the right ethernet port.
 * Log in to ESXi with root creds.
 
-## Deliverables
+![image](https://github.com/user-attachments/assets/6129653b-7e2d-49d1-b18d-07481d75816c)
 
+* Create both a Virtual Switch and a Port Group called 480-WAN.
+
+![image](https://github.com/user-attachments/assets/53029e3f-fb10-4288-9ab1-4790d3bedd98)
+
+![image](https://github.com/user-attachments/assets/f0a69c44-7c67-4d10-9fe3-2f2e30801148)
+
+* Create a firewall using a vyOS ISO and set up accordingly. (Documentation coming soon)
+
+* Create a new VM called xubuntu-wan, set up internet connection using the connection settings below.
+
+![image](https://github.com/user-attachments/assets/85062a94-254f-4160-8e33-33046cb197ca)
