@@ -20,6 +20,6 @@ PTR Records
 
 #### Installing DHCP
 
-
+![image](https://github.com/user-attachments/assets/24ca93d6-a646-40da-8909-50db677970fd)
 
 ## Deliverables:
