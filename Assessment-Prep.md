@@ -40,6 +40,10 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 ` save `
 
+### DNS Forwarding
+
+![image](https://github.com/user-attachments/assets/1c04656d-ca51-4c47-8536-583760f08574)
+
 ## New VMs
 
 ### DHCP-02
