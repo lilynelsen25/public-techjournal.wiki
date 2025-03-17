@@ -2,16 +2,27 @@
 
 ## FW01
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d35d7820-7fff-322b-d07e-33c5f866d3b4"><div dir="ltr" style="margin-left:0pt;" align="left">
-configureset interfaces ethernet eth0 description SEC350-WANcommitsaveexit
---
+### Set Descriptions:
 
+configure
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+set interfaces ethernet eth0 description SEC350-WAN
+
+commit
+
+save
+
+exit
+
+### Set Interface Addresses
+
+set interfaces ethernet ethX address IPADDRESS/MASK
+
+### Set Protocol & Name Server:
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+
+set system name-server 10.0.17.2
 
 ## New VMs
 
