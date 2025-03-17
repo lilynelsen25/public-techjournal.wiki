@@ -4,15 +4,15 @@
 
 ### Set Descriptions:
 
-configure
+` configure `
 
-set interfaces ethernet eth0 description SEC350-WAN
+` set interfaces ethernet eth0 description SEC350-WAN `
 
-commit
+` commit `
 
-save
+` save `
 
-exit
+` exit `
 
 ### Set Interface Addresses
 
@@ -20,10 +20,12 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 ### Set Protocol & Name Server:
 
-set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+` set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 `
 
-set system name-server 10.0.17.2
+` set system name-server 10.0.17.2 `
 
 ## New VMs
 
-Installed wazuh on DHCP & 
+### DHCP-02
+
+` hostnamectl set-hostname _hostname_ `
