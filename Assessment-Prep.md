@@ -24,8 +24,23 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 ` set system name-server 10.0.17.2 `
 
+### Set NAT Rules
+
+` configure
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save `
+
 ## New VMs
 
 ### DHCP-02
 
 ` hostnamectl set-hostname dhcp02-lily `
+
+#### Netplan
+
+![image](https://github.com/user-attachments/assets/710700d0-7799-41c8-b205-39093bd1debc)
+
