@@ -28,4 +28,4 @@ set interfaces ethernet ethX address IPADDRESS/MASK
 
 ### DHCP-02
 
-` hostnamectl set-hostname _hostname_ `
+` hostnamectl set-hostname dhcp02-lily `
